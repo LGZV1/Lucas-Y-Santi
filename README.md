@@ -13,7 +13,25 @@ Llista de projectes d'SMX2C del curs 2026-2027.
 Santi Osella y Lucas Gagliano · SMX2 · INS Palamós
 ![Ferronetwork](image.png) 
 
-### 1. Que va el projecte
+### 1 On s'emmarca el projecte
+
+Todo comienza en AutoDrive Motors, una empresa dedicada a la fabricación y distribución de vehículos.
+
+AutoDriver es una marca Española de coches de escala media, distribuye coches principalmente en Cataluña. A pesar de ser una compañía moderna y contar con miles de trabajadores, sus instalaciones tienen un problema: sus sistemas de seguridad es anticuado y estan buscando ayuda con los siguiente porblemas.
+
+- Cámaras de vigilancia anticuadas. (Seguridad Fisica)
+- Accesos a zonas restringidas sin suficiente control. (Seguridad Fisica)
+- Falta de supervisión en tiempo real.(Seguridad Fisica)
+- Riesgo de robos de vehículos, piezas y material. (seguridad Fisica)
+- Sistemas informáticos vulnerables. (Seguridad informática)
+- Sitios de trabajos poco eficiente de forma online. (Organización digital)
+- No tienen pagina web. (Presencia digital)
+- Su forma de organizar a los trabajadores es muy anticuada y poco segura. (Organización digital)
+
+La dirección de AutoDrive Motors sabe que necesita una renovacion inminente ya que AutoDrive necesita estar a punto para dentro de unos meses ya que tienen una colaboracion con la marca de neumaticos Michelin.
+
+Lo que hara AutoDrive es
+
 FerroNetwork és una companyia a gran escala que que s'encarrega del serveis de seguretat i ciberseguretat centrat en l'àmbit tecnològic i físic de la seguretat, per a demostrar com funciona la companyia els mostrarem com funciona internament FerroNetwork
 
 El sistema que implementem es diu "eye hunter" és un conjunt de normes al costat de mesures de seguretat per a evitar molts problemes de bretxes de seguretat (físiques/digítale) o filtracions d'informació rellevant a part de garantir algunes mesures de defensa físiques tecnològiques avançades connectades amb la xarxa. Aquest sistema compleix els requisits necessaris per a donar una major seguretat als teus districtes i a la teva xarxa empresarial.
