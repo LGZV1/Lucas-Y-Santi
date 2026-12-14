@@ -168,3 +168,5 @@ Funció
 5E.Accedeix a la web per a realitzar sol·licituds o compres.
 
 6F.Proporcionen serveis com VPN, seguretat i emmagatzematge cloud.
+<img width="918" height="532" alt="Capturaesquema" src="https://github.com/user-attachments/assets/45afb39c-9aed-4c77-a2e2-b160434c49b2" />
+
